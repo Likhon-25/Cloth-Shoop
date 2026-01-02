@@ -1,0 +1,443 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto Mono", monospace;
+}
+
+/* navegation  style start */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    width: 1128px;
+    margin: 0 auto;
+    margin-bottom: 70px;
+}
+
+.nav-logo {
+    width: 148px;
+    align-items: center;
+}
+
+.menu-logo {
+    width: 48px;
+    height: 48px;
+    align-items: center;
+    margin-top: 15px;
+    /* margin: 0; */
+}
+
+/* navegation  style  end */
+
+/* hero section start */
+.hero {
+    margin: 0 auto;
+    max-width: 1128px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.hero-container {
+    background-color: #FEEAE9;
+    padding: 30px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 0 auto;
+    /* text-align: center; */
+}
+
+.hero-container h2 {
+    font-size: 56px;
+    font-weight: bold;
+    /* margin-bottom: 20px; */
+}
+
+.hero-container p {
+    font-size: 16px;
+    color: #4E4E4E;
+    margin-bottom: 30px;
+}
+
+.hero-container h3 {
+    font-size: 41px;
+    color: #FF136F;
+    margin-bottom: 20px;
+}
+
+.hero-container .btn {
+    padding: 14px 30px;
+    background-color: #FF136F;
+    font-size: 16px;
+    color: #ffffff;
+    border: none;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    width: 402px;
+}
+
+/* hero section end */
+
+/* product section start */
+.product {
+    margin-bottom: 100px;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.product-container {
+    width: 1128px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.categori {
+    margin-bottom: 98px;
+}
+
+.categori h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.categori-card-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 26px;
+    margin: 0 auto;
+}
+
+.categori-card {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin: 0 auto;
+    align-items: center;
+    padding: 10px 20px;
+    width: 359px;
+    height: 120px;
+    background-color: #FF9C35;
+    border-radius: 10px;
+}
+
+.categori-card .Watch {
+    background-color: #FF9C35;
+}
+
+.categori-card h3 {
+    font-size: 36px;
+    color: #ffffff;
+}
+
+.Shoes {
+    margin-bottom: 98px;
+}
+
+.Shoes h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.shoes-card-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    /* margin: 0 auto; */
+}
+
+.shoes-card {
+    border: 2px solid #8d8d8d;
+    padding: 11px;
+    border-radius: 10px;
+    text-align: center;
+    width: 360px;
+}
+
+.show-image img {
+    width: 336px;
+    height: 202px;
+}
+
+.shoes-card h3 {
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.shoes-card p {
+    font-size: 16px;
+    color: #4E4E4E;
+    margin-bottom: 26px;
+}
+
+.shoes-card .price {
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.card-btn {
+    padding: 14px 20px;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 16px;
+    border-radius: 6px;
+    margin-bottom: 40px;
+}
+
+.Bagpack {
+    margin-bottom: 98px;
+}
+
+.Bagpack h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.bag-image img {
+    width: 220px;
+    height: 200px;
+    margin-bottom: 20px;
+}
+
+/* product section end */
+
+/* Footer sction style start */
+.footer {
+    width: 1128px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.footer-container {
+    background-color: #fad0e1;
+    padding: 146px 246px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.footer-container h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.footer-container p {
+    font-size: 16px;
+    color: #8d8d8d;
+    margin-bottom: 20px;
+}
+
+.sarch {
+    display: flex;
+}
+
+.sarch input {
+    width: 550px;
+    height: 65px;
+    border: none;
+}
+
+.footer-btn button {
+    width: 157px;
+    height: 65px;
+    border: none;
+    background-color: #FF136F;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.footer-btn button {
+    font-size: 20px;
+    color: #ffffff;
+}
+
+/* Footer sction style end */
+
+/* ! Responsive start */
+/* Tablet */
+@media (max-width: 992px) {
+
+    /* * nav responsive start */
+    .nav {
+        padding: 15px 20px;
+        margin-bottom: 50px;
+    }
+
+    .nav-logo img {
+        width: 130px;
+    }
+
+    .menu-logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    /* * hero responsive start */
+    .hero-container {
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 40px;
+    }
+
+    .hero-content h3 {
+        font-size: 32px;
+    }
+
+    .hero-image {
+        width: 320px;
+    }
+
+    /* * product section responsive */
+    .categori-card,
+    .shoes-card {
+        width: 48%;
+    }
+
+    .categori-card h3 {
+        font-size: 26px;
+    }
+
+    .Shoes h2,
+    .Bagpack h2,
+    .categori h2 {
+        font-size: 30px;
+    }
+
+    /* *footer section responsive */
+    .footer-container {
+        padding: 90px 40px;
+    }
+
+    .sarch input {
+        width: 400px;
+        height: 55px;
+    }
+
+    .footer-btn button {
+        width: 140px;
+        height: 55px;
+        font-size: 18px;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    /* * nav responsive start */
+    .nav {
+        padding: 10px 15px;
+        margin-bottom: 40px;
+    }
+
+    .nav-logo img {
+        width: 110px;
+    }
+
+    .menu-logo img {
+        width: 35px;
+        height: 35px;
+    }
+
+    /* * hero responsive start */
+    .hero-container {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 20px;
+        gap: 10px;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .hero-content h3 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .hero-image {
+        width: 250px;
+    }
+
+    .hero-content .btn {
+        width: 100%;
+        padding: 12px 0;
+        font-size: 15px;
+    }
+
+    /* * product section responsive */
+    .product-container {
+        padding: 0 10px;
+    }
+
+    .categori-card,
+    .shoes-card {
+        width: 100%;
+    }
+
+    .categori h2,
+    .Shoes h2,
+    .Bagpack h2 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .categori-card {
+        justify-content: space-between;
+    }
+
+    .shoes-card {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .card-btn {
+        width: 100%;
+        padding: 12px;
+    }
+
+    /* * Footer section responsive */
+    .footer-container {
+        padding: 60px 20px;
+    }
+
+    .sarch {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .sarch input {
+        width: 100%;
+        height: 50px;
+        border-radius: 10px;
+    }
+
+    .footer-btn button {
+        width: 100%;
+        height: 50px;
+        border-radius: 10px;
+    }
+
+    .footer-container h2 {
+        font-size: 24px;
+    }
+
+    .footer-container p {
+        font-size: 14px;
+    }
+}
